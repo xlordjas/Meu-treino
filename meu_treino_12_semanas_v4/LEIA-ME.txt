@@ -1,0 +1,26 @@
+MEU TREINO · 12 SEMANAS (versão 2)
+
+NOVIDADES
+- Visual limpo, com tema claro/escuro e navegação por abas (Hoje, Treino, Extras, Evolução, Guia).
+- Semanas separadas por fase (Adaptação, Progressão, Recuperação...). Nas semanas 4, 8 e 12 as séries são reduzidas automaticamente e os saltos seguem a progressão do guia.
+- Cada exercício tem botões de séries, timer de descanso automático, dicas "Como fazer" e vídeo embutido (YouTube).
+- Aba Extras com treinos sugeridos: aquecimento, preparação para saltos, core, cardio leve, HIIT leve e mobilidade.
+- Evolução com gráfico, histórico, importar/exportar backup.
+- Seus dados da versão anterior são migrados automaticamente.
+
+COMO USAR NO ANDROID
+1. Extraia o ZIP e publique o index.html (obrigatório) e, se possível, manifest.webmanifest, sw.js e a pasta icons, no mesmo local HTTPS.
+2. Abra o endereço no Chrome do Android > menu ⋮ > "Instalar app".
+3. Cada exercício tem "Demonstração": imagens do início e fim do movimento, embutidas no app (funcionam offline e sem YouTube). O "Vídeo online" é opcional e precisa de internet.
+   (Abrir o index.html direto do arquivo funciona para ver, mas o YouTube pode recusar o vídeo fora de HTTPS.)
+
+COMO EDITAR
+- No index.html, procure por "const DAYS" para editar exercícios, séries, descanso e vídeos (campo v = ID do YouTube, o que vem depois de "v=" no link).
+- Se algum vídeo não abrir (o dono pode bloquear incorporação), use "Abrir no YouTube" ou troque o ID.
+
+IMPORTANTE
+- Não é um APK; é um app web instalável (PWA).
+- Dados ficam neste aparelho. Use "Exportar backup" de vez em quando.
+- A ficha é um modelo geral. Ajuste cargas, técnica e volume de saltos com um profissional de educação física.
+
+CRÉDITO: imagens do projeto free-exercise-db (domínio público). Exercícios sem imagem (saltos, vôlei, cardio) mostram só dicas e o vídeo online.
